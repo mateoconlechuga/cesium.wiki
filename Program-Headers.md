@@ -36,6 +36,7 @@ More information is available [here](https://github.com/CE-Programming/toolchain
 ## BASIC Headers
 
 The Basic header only supports an icon. A description is not currently available.
+I recommend using TIFreak's icon creator, available [here](https://www.ticalc.org/archives/files/fileinfo/460/46035.html), to avoid having to create the image manually. 
 
     ::DCS
     :"256 byte hex string"
