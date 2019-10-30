@@ -41,3 +41,6 @@ I recommend using TIFreak's icon creator, available [here](https://www.ticalc.or
     ::DCS
     :"256 byte hex string"
 
+## ICE Headers
+
+ICE programs can have specialized headers too, although in the end they end up as assembly headers. The format is described [here](https://github.com/PeterTillema/ICE/wiki/Icon-and-description).
