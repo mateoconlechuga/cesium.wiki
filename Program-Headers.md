@@ -26,7 +26,7 @@ create the below icon, without needing to do it manually.
         db 255,192,255,255,255,192,192,255,255,192,192,255,255,255,192,255
         db 255,255,255,255,255,255,255,255,255,255,255,255,255,255,255,255
         db "Program Description",0  ; string to display in Cesium
-.program_start:
+    .program_start:
 
 ## C Headers
 
