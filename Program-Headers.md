@@ -16,6 +16,15 @@ Note that '0' indicates a transparent color.
 
 Additional icons and description formats are as follows:
 
+Icon and description:
+
+    ::"Description"
+    ::"256 character hex string"
+
+Description only header:
+
+    ::"Description"
+
 Monochrome 8x8 icon:
 
     ::DCS
