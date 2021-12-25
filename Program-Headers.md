@@ -12,7 +12,19 @@ I recommend using TIFreak's icon creator, available [here](https://www.ticalc.or
 Note that '0' indicates a transparent color.
 
     ::DCS
-    :"256 byte hex string"
+    :"256 character hex string"
+
+Additional icons and description formats are as follows:
+
+Monochrome 8x8 icon:
+
+    ::DCS
+    :"16 character hex string"
+
+Monochrome 16x16 icon:
+
+    ::DCS6
+    :"64 character hex string"
 
 ## ICE Headers
 
